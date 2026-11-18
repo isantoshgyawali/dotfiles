@@ -1,4 +1,4 @@
-//-- FILE SHARING ft. 0x0.st
+//-- FILE SHARING ft. 0x0.st && catbox.moe
 curl -F"file=@<filename>" -Fexpires=1 0x0.st
 
 //-- SCREEN SHARING ft. screesy.marijn.it

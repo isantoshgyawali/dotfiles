@@ -29,7 +29,7 @@ hl.config({
 
 -- gesture-config [https://wiki.hypr.land/configuring/core/binds/gestures]
 hl.gesture({
-    fingers = 3,
+    fingers = 4,
     direction = "up",
     action = function()
         hl.exec_cmd("cheese")
@@ -37,7 +37,7 @@ hl.gesture({
 })
 
 hl.gesture({
-    fingers = 3,
+    fingers = 4,
     direction = "down",
     action = function()
         hl.exec_cmd("obs")
