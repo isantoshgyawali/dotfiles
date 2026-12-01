@@ -1,3 +1,5 @@
+# Add deno completions to search path
+if [[ ":$FPATH:" != *":/home/cosnate/.config/zsh/completions:"* ]]; then export FPATH="/home/cosnate/.config/zsh/completions:$FPATH"; fi
 #-- checks if user's local binary directories ($HOME/.local/bin and $HOME/bin) are
 #-- added to the beginning of the PATH variable if they are not already included
 if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]
@@ -120,3 +122,4 @@ export CXX=clang++
 
 # opencode
 export PATH=/home/cosnate/.opencode/bin:$PATH
+. "/home/cosnate/.deno/env"

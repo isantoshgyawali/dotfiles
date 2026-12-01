@@ -60,7 +60,7 @@ function tnm() {
 
         # Wait forever until Ctrl-C
         while :; do sleep 1; done
-    }
+}
 
 #-----------
 # dir/files |
@@ -141,7 +141,10 @@ function v() {
 function yt-dlpp() {
     for profile in "$XDG_CONFIG_HOME/zen"/*; do
         echo "Trying: $profile"
-        yt-dlp --cookies-from-browser "firefox:$profile" $1 && break
+        if yt-dlp --cookies-from-browser "firefox:$profile" "$1"; then
+            notify-send "Download complete"
+            break
+        fi
     done
 }
 

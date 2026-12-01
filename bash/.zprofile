@@ -21,9 +21,9 @@ export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
 
 # --- androidStudio ---
-export ANDROID_USER_HOME=$HOME/.config/.android
-export ANDROID_AVD_HOME=$HOME/.config/.android/avd
 export ANDROID_HOME="$HOME/Android/Sdk"
+export ANDROID_USER_HOME=$HOME/.config/.android
+export ANDROID_AVD_HOME=$ANDROID_USER_HOME/avd
 export PATH="$PATH:$ANDROID_HOME/platform-tools"
 
 export JAVA_HOME=/usr/lib/jvm/jdk-21.0.12.1-oracle-x64
