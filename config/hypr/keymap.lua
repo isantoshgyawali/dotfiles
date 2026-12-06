@@ -79,7 +79,7 @@ bind("SUPER + SHIFT + g", script("noBorder.sh"))
 -------------------------------------
 bind("SUPER + Tab", hl.dsp.exec_cmd("zen"))
 bind("SUPER + SHIFT + p", hl.dsp.exec_cmd("zen --private-window"))
-bind("SUPER + escape", hl.dsp.exec_cmd("zen --blank-window && pkill zen", { workspace = 1}))
+bind("SUPER + escape", hl.dsp.exec_cmd("pkill -x zen 2>/dev/null; zen --blank-window", { workspace = 1}))
 bind("SUPER + ALT + L", hl.dsp.exec_cmd("hyprlock"))
 bind("SUPER + n", script("blue.sh"))
 bind("ALT + F4", script("Wlogout.sh"))

@@ -102,13 +102,13 @@ def convert_file(category, fmt, source):
         else:
             codecs = {
                 "MP4": [
-                    "-c:v", "libx264",
+                    "-c:v", "h264",
                     "-pix_fmt", "yuv420p",
                     "-c:a", "aac",
                     "-movflags", "+faststart"
                 ],
                 "MKV": [
-                    "-c:v", "libx264",
+                    "-c:v", "h264",
                     "-pix_fmt", "yuv420p",
                     "-c:a", "aac"
                 ],
@@ -119,7 +119,7 @@ def convert_file(category, fmt, source):
                     "-c:a", "libopus"
                 ],
                 "MOV": [
-                    "-c:v", "libx264",
+                    "-c:v", "h264",
                     "-pix_fmt", "yuv420p",
                     "-c:a", "aac"
                 ],
